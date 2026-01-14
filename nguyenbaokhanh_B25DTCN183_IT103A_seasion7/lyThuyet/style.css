@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.text {
+  background-color: red;
+  width: 300px;
+  height: 300px;
+  border: 5px solid black;
+  padding: 10px;
+  margin-bottom: 30px;
+  /* Bo góc */
+  border-radius: 100%;
+}
+
+.text_v3 {
+  background-color: rgb(207, 160, 160);
+  width: 300px;
+  height: 200px;
+  border: 5px solid black;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.text_v2 {
+  background-color: pink;
+  width: 200px;
+  height: 200px;
+}
+
+.demo {
+  width: 100px;
+  height: 100px;
+  background-color: aqua;
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+.hidden {
+  visibility: hidden;
+}
+.ongNoi {
+  border: 10px solid #931c1cd9;
+  width: 600px;
+  height: 600px;
+  margin: 30px;
+  position: absolute;
+}
+
+.cha {
+  width: 300px;
+  height: 300px;
+  border: 5px solid black;
+  margin: 30px;
+  position: static;
+  background-color: aqua;
+}
+
+.con_1 {
+  border: 2px solid red;
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  background-color: bisque;
+  top: 0;
+}
+
+.btn {
+  padding: 15px;
+  margin-left: 50px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+.btn:hover {
+  background-color: yellow;
+  /*transform: translateY(20px) scale(1.5);*/
+  transform: rotate(180deg);
+}

@@ -1,0 +1,253 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  line-height: 1.5;
+  color: #668e47;
+  background-color: #bef6b7;
+  padding-top: 60px;
+}
+
+header {
+  background-image: url("https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=1200");
+  background-size: cover;
+  background-position: center;
+  color: black;
+  padding: 20px 0;
+  text-align: center;
+}
+
+h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+h1:hover {
+  color: blue;
+}
+nav {
+  background-color: #1a472a;
+  padding: 15px 0;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  margin: 0 5px;
+  display: inline-block;
+  transition: background-color 0.3s;
+  border-radius: 5px;
+  transition: all 0.5s ease;
+}
+
+nav a:hover {
+  background-color: #2d8659;
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.image {
+  background-image: url("https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=1200");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+  margin-bottom: 40px;
+  border-radius: 10px;
+}
+
+.image img {
+  width: 400px;
+  border-radius: 10px;
+  margin: 20px 0;
+  transition: all 1s ease;
+}
+.image img:hover {
+  transform: scale(1.1);
+}
+.tieuDe {
+  font-size: 2.5em;
+  margin-top: 20px;
+}
+
+.Anh {
+  font-size: 1.2em;
+  margin-top: 15px;
+}
+
+section {
+  background: white;
+  margin: 30px 0;
+  padding: 40px;
+  border-radius: 10px;
+}
+
+section h2 {
+  color: #1a472a;
+  margin-bottom: 20px;
+  font-size: 2em;
+  border-right: 5px solid #2d8659;
+  padding-left: 15px;
+}
+.vanBan {
+  margin-top: 15px;
+}
+
+.box {
+  background-color: #fff3cd;
+  border-left: 5px solid #ffc107;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 5px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+table th {
+  background-color: #1a472a;
+  color: white;
+  padding: 15px;
+  text-align: left;
+}
+
+table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+table tr:hover {
+  background-color: #f5f5f5;
+}
+
+ul {
+  margin: 20px 0;
+}
+
+ul li {
+  padding: 10px 0;
+  border-bottom: 1px dashed #ddd;
+}
+
+form {
+  background-color: #a1b2ff;
+  padding: 30px;
+  border-radius: 10px;
+  color: white;
+}
+
+h3 {
+  color: #2d8659;
+  margin-top: 20px;
+}
+
+.thanhTich {
+  text-align: center;
+  background-color: #f0f0f0;
+  font-weight: bold;
+  padding: 15px;
+}
+.vanBan2 {
+  margin-bottom: 20px;
+}
+.group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="range"],
+textarea,
+select {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+textarea {
+  resize: vertical;
+  height: 100px;
+}
+
+#dang-ky h2 {
+  border-right: 0px;
+  border-bottom: 5px solid yellowgreen;
+}
+
+.checkbox {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 10px 0;
+}
+
+.checkbox label {
+  display: flex;
+  align-items: center;
+  font-weight: normal;
+}
+
+.checkbox input[type="checkbox"] {
+  width: auto;
+  margin-right: 8px;
+}
+
+button {
+  background-color: #1a472a;
+  color: white;
+  padding: 15px 40px;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+}
+
+button:hover {
+  background-color: #2d8659;
+}
+
+footer {
+  background-color: #1a472a;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 40px;
+}
+
+footer a {
+  color: #2d8659;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.vanBan3 {
+  margin-top: 10px;
+}
